@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: url("D:\react-login-form-master\image.jpg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100%;
+    margin: 0; /* To ensure there is no unwanted scroll */
+}
+
+.container {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+}
+
+.container > form {
+    width: 70%;
+    border: 1px solid #dfdfdf;
+    padding: 20px;
+    border-radius: 5px;
+    background: #fff;
+}
+
+input {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 25px;
+    border-radius: 9%;
+}
+
+pre {
+    width: 70%;
+    color: #fff;
+    font-size: larger;
+}
+
+button {
+    background: #05b462 !important;
+    padding: 5px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+p {
+    color: rgb(255, 0, 0);
+}
+
+.text {
+    margin: 2px;
+    padding: 5px;
+}
+
+span {
+    color: rgb(0, 95, 236);
+    cursor: pointer;
+}
+.watermark {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 20px; /* Increased font size */
+    color: rgba(198, 14, 23, 0.956); /* Semi-transparent white for visibility */
+    font-weight: bold; /* Makes text more prominent */
+    z-index: 9999; /* Ensures it stays on top of other elements */
+    pointer-events: none; /* Prevents interaction */
+    text-shadow: 1px 1px 2px black; /* Adds a subtle shadow for contrast */
+}
+
